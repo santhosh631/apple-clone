@@ -1,0 +1,385 @@
+/* Home Page Stylesheet */
+
+/* Hero Banner Sections */
+.hero-section {
+  position: relative;
+  width: 100%;
+  height: 620px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding-top: 55px;
+  text-align: center;
+  overflow: hidden;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Specific Hero Theme Colors */
+.hero-section.theme-dark {
+  background-color: #000000;
+  color: var(--apple-white);
+}
+
+.hero-section.theme-light {
+  background-color: #f5f5f7;
+  color: var(--apple-black);
+}
+
+.hero-content {
+  z-index: 10;
+  max-width: 800px;
+  padding: 0 20px;
+}
+
+.hero-title {
+  font-size: 56px;
+  font-weight: 600;
+  letter-spacing: -0.005em;
+  line-height: 1.07;
+  margin-bottom: 6px;
+}
+
+.hero-subtitle {
+  font-size: 24px;
+  font-weight: 400;
+  letter-spacing: 0.004em;
+  line-height: 1.15;
+  margin-bottom: 12px;
+}
+
+.hero-caption {
+  font-size: 16px;
+  color: var(--apple-medium-gray);
+  margin-bottom: 15px;
+}
+
+/* Background product layouts for Hero */
+.hero-image-wrapper {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 380px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  z-index: 1;
+}
+
+.hero-image-wrapper img {
+  max-height: 100%;
+  object-fit: contain;
+  transition: transform 0.5s cubic-bezier(0.25, 0.1, 0.25, 1);
+}
+
+.hero-section:hover .hero-image-wrapper img {
+  transform: scale(1.03);
+}
+
+/* Promo Grid Section */
+.promo-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  padding: 12px;
+  background-color: var(--apple-white);
+}
+
+.promo-card {
+  position: relative;
+  height: 500px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding-top: 50px;
+  text-align: center;
+  border-radius: 0;
+  overflow: hidden;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.promo-card.theme-dark {
+  background-color: #000000;
+  color: var(--apple-white);
+}
+
+.promo-card.theme-light {
+  background-color: #f5f5f7;
+  color: var(--apple-black);
+}
+
+.promo-content {
+  z-index: 10;
+  padding: 0 20px;
+}
+
+.promo-title {
+  font-size: 40px;
+  font-weight: 600;
+  letter-spacing: -0.002em;
+  line-height: 1.1;
+  margin-bottom: 4px;
+}
+
+.promo-subtitle {
+  font-size: 19px;
+  font-weight: 400;
+  letter-spacing: 0.008em;
+  margin-bottom: 8px;
+}
+
+.promo-caption {
+  font-size: 14px;
+  color: var(--apple-medium-gray);
+  margin-bottom: 12px;
+}
+
+.promo-image-wrapper {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 280px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  z-index: 1;
+}
+
+.promo-image-wrapper img {
+  max-height: 100%;
+  object-fit: contain;
+  transition: transform 0.5s cubic-bezier(0.25, 0.1, 0.25, 1);
+}
+
+.promo-card:hover .promo-image-wrapper img {
+  transform: scale(1.04);
+}
+
+/* Apple TV+ Premium Slider Section */
+.tv-carousel-section {
+  background-color: var(--apple-white);
+  padding: 60px 0;
+  overflow: hidden;
+  position: relative;
+}
+
+.tv-carousel-header {
+  max-width: 1024px;
+  margin: 0 auto 30px;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.tv-carousel-header h2 {
+  font-size: 40px;
+  font-weight: 600;
+  letter-spacing: -0.009em;
+}
+
+.carousel-viewport {
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+}
+
+.carousel-track {
+  display: flex;
+  transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+  will-change: transform;
+}
+
+.carousel-slide {
+  flex: 0 0 auto;
+  width: 980px;
+  /* Base width of slide */
+  max-width: 90vw;
+  margin: 0 10px;
+  height: 500px;
+  position: relative;
+  border-radius: 18px;
+  overflow: hidden;
+  opacity: 0.4;
+  transform: scale(0.95);
+  transition: opacity 0.6s, transform 0.6s;
+  background-size: cover;
+  background-position: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.carousel-slide.active {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.slide-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.8) 0%, rgba(0, 0, 0, 0.4) 30%, transparent 60%);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 40px 60px;
+  color: var(--apple-white);
+  box-sizing: border-box;
+}
+
+.slide-genre {
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 8px;
+}
+
+.slide-title-area {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.slide-title {
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.slide-desc {
+  font-size: 14px;
+  opacity: 0.8;
+  max-width: 500px;
+  margin-top: 5px;
+}
+
+.slide-btn {
+  background-color: var(--apple-white);
+  color: var(--apple-black);
+  padding: 10px 24px;
+  border-radius: 980px;
+  font-weight: 600;
+  font-size: 14px;
+  border: none;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: var(--transition-fast);
+}
+
+.slide-btn:hover {
+  background-color: rgba(255, 255, 255, 0.9);
+  transform: scale(1.02);
+}
+
+.slide-btn svg {
+  fill: currentColor;
+  width: 12px;
+  height: 12px;
+}
+
+/* Slider indicators and controls */
+.carousel-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.carousel-indicators {
+  display: flex;
+  gap: 10px;
+}
+
+.indicator {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--apple-border);
+  cursor: pointer;
+  transition: var(--transition-fast);
+}
+
+.indicator.active {
+  background-color: var(--apple-black);
+  transform: scale(1.2);
+}
+
+.carousel-play-pause {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--apple-black);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.carousel-play-pause svg {
+  fill: currentColor;
+  width: 16px;
+  height: 16px;
+}
+
+/* Tablet & Mobile tweaks */
+@media (max-width: 992px) {
+  .hero-title {
+    font-size: 44px;
+  }
+  .hero-subtitle {
+    font-size: 20px;
+  }
+  .carousel-slide {
+    height: 400px;
+  }
+  .slide-overlay {
+    padding: 30px 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  .promo-grid {
+    grid-template-columns: 1fr;
+  }
+  .hero-section {
+    height: 520px;
+  }
+  .hero-title {
+    font-size: 36px;
+  }
+  .hero-subtitle {
+    font-size: 18px;
+  }
+  .promo-card {
+    height: 450px;
+  }
+  .promo-title {
+    font-size: 32px;
+  }
+  .promo-subtitle {
+    font-size: 16px;
+  }
+  .carousel-slide {
+    height: 300px;
+  }
+  .slide-overlay {
+    padding: 20px 25px;
+  }
+  .slide-desc {
+    display: none;
+  }
+  .tv-carousel-header h2 {
+    font-size: 28px;
+  }
+}

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="100%" height="100%">
+  <defs>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="200" cy="275" rx="140" ry="12" fill="url(#shadow)"/>
+
+  <!-- iPad 1: Front Face (Floating Left, angled) -->
+  <g transform="translate(70, 40) rotate(8) scale(0.65)">
+    <rect x="0" y="0" width="200" height="290" rx="18" fill="#111" stroke="#d2dfeb" stroke-width="2"/>
+    <rect x="8" y="8" width="184" height="274" rx="12" fill="#050505"/>
+    <!-- Wallpaper artwork -->
+    <path d="M 8 200 C 50 150, 150 250, 192 140 L 192 282 L 8 282 Z" fill="#2d6fa8" opacity="0.25"/>
+  </g>
+
+  <!-- iPad 2: Back Face (Floating Right, angled opposite) -->
+  <g transform="translate(190, 60) rotate(-12) scale(0.65)">
+    <rect x="0" y="0" width="200" height="290" rx="18" fill="#d2dfeb" stroke="#aabccf" stroke-width="2"/>
+    <!-- Logo -->
+    <path d="M 100 145 c -3 0 -6.8 2.2 -9 2.2 s -5.2 -2.2 -8.2 -2.2 c -5.2 0 -10.5 4.5 -10.5 11.2 c 0 10.5 9 18.8 12 18.8 s 3.8 -2.2 8.2 -2.2 s 5.2 2.2 8.2 2.2 s 11.2 -7.5 11.2 -15.8 c 0 -8.2 -6.8 -14.2 -12 -14.2 z" fill="#ffffff" fill-opacity="0.4"/>
+    <!-- Single camera bump -->
+    <circle cx="30" cy="30" r="10" fill="#c3d2df"/>
+    <circle cx="30" cy="30" r="5" fill="#000"/>
+  </g>
+</svg>

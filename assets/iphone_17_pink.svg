@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="100%" height="100%">
+  <defs>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Left: Hand holding older iPhone (iPhone 13, stickers on back) -->
+  <g transform="translate(60, 50)">
+    <!-- Phone Back -->
+    <rect x="30" y="40" width="80" height="160" rx="14" fill="#a4c2cb" stroke="#7fa2ad" stroke-width="1"/>
+    <!-- Diagonal stickers representation -->
+    <circle cx="50" cy="120" r="10" fill="#f1c40f" opacity="0.8"/>
+    <rect x="70" y="130" width="25" height="10" rx="2" fill="#e74c3c" transform="rotate(15 70 130)" opacity="0.8"/>
+    <!-- Hand Silhouette holding phone -->
+    <path d="M 0 160 C 20 150, 40 120, 50 140 C 60 160, 40 180, 20 200 Z" fill="#e2a07c" opacity="0.9"/>
+  </g>
+
+  <!-- Right: Hand holding new iPhone box (iPhone 17 Pro) -->
+  <g transform="translate(200, 40)">
+    <!-- White Premium Box -->
+    <rect x="30" y="30" width="90" height="175" rx="4" fill="#ffffff" stroke="#e0e0e0" stroke-width="1.5"/>
+    <rect x="32" y="32" width="86" height="171" rx="2" fill="#ffffff"/>
+    <!-- Minimal phone screen print on box -->
+    <rect x="42" y="47" width="70" height="140" rx="10" fill="none" stroke="#aba69f" stroke-width="1"/>
+    <ellipse cx="77" cy="117" rx="20" ry="20" fill="none" stroke="#e0e0e0" stroke-width="0.5"/>
+    <!-- Hand holding box -->
+    <path d="M 140 140 C 120 140, 110 110, 100 130 C 90 150, 115 180, 140 190 Z" fill="#fdd5bf" opacity="0.9"/>
+  </g>
+
+  <!-- Trade icon in center -->
+  <g transform="translate(180, 120)">
+    <path d="M 0 15 L 20 0 L 20 10 L 40 10 L 40 20 L 20 20 L 20 30 Z" fill="#0066cc" opacity="0.85"/>
+  </g>
+</svg>

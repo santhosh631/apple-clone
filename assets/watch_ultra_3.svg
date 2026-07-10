@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="100%" height="100%">
+  <!-- Neon green Ocean Band -->
+  <rect x="112" y="20" width="76" height="260" rx="10" fill="#39ff14"/>
+  <!-- Ridges of Ocean band -->
+  <line x1="112" y1="50" x2="188" y2="50" stroke="#26b307" stroke-width="4"/>
+  <line x1="112" y1="80" x2="188" y2="80" stroke="#26b307" stroke-width="4"/>
+  <line x1="112" y1="110" x2="188" y2="110" stroke="#26b307" stroke-width="4"/>
+  <line x1="112" y1="190" x2="188" y2="190" stroke="#26b307" stroke-width="4"/>
+  <line x1="112" y1="220" x2="188" y2="220" stroke="#26b307" stroke-width="4"/>
+  <line x1="112" y1="250" x2="188" y2="250" stroke="#26b307" stroke-width="4"/>
+  <!-- Watch Case (Ultra) -->
+  <rect x="68" y="60" width="164" height="180" rx="28" fill="#aba69f" stroke="#8c8780" stroke-width="3"/>
+  <rect x="73" y="65" width="154" height="170" rx="23" fill="#1c1d1f"/>
+  <!-- Orange Button side guard -->
+  <rect x="60" y="115" width="9" height="30" rx="2" fill="#ff5a00"/>
+  <!-- Crown Guard -->
+  <path d="M 230 90 L 235 100 L 235 200 L 230 210 Z" fill="#aba69f"/>
+  <rect x="231" y="115" width="7" height="40" rx="2" fill="#555"/>
+  <!-- Compass face -->
+  <circle cx="150" cy="150" r="50" fill="none" stroke="#39ff14" stroke-width="1.5" stroke-dasharray="3,3"/>
+  <text x="150" y="118" font-family="-apple-system, sans-serif" font-size="9" fill="#ff5a00" text-anchor="middle" font-weight="700">N</text>
+  <text x="150" y="191" font-family="-apple-system, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">S</text>
+  <text x="150" y="154" font-family="-apple-system, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">240° W</text>
+</svg>

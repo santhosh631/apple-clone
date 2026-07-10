@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 300" width="100%" height="100%">
+  <defs>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="250" cy="260" rx="210" ry="16" fill="url(#shadow)"/>
+
+  <!-- Left MacBook Air (Angled Rightwards) -->
+  <g transform="translate(140, 110) rotate(15) scale(0.75)">
+    <!-- Display -->
+    <rect x="50" y="20" width="220" height="140" rx="8" fill="#09090a" stroke="#8cbbf1" stroke-width="1.5"/>
+    <rect x="56" y="26" width="208" height="128" rx="5" fill="#030303"/>
+    <!-- Keyboard Base -->
+    <path d="M 30 160 L 290 160 L 310 178 A 3 3 0 0 1 307 182 L 13 182 A 3 3 0 0 1 10 178 Z" fill="#8cbbf1" stroke="#5d8bc1" stroke-width="0.8"/>
+  </g>
+
+  <!-- Right MacBook Air (Angled Leftwards, Overlaying) -->
+  <g transform="translate(220, 75) rotate(-18) scale(0.75)">
+    <!-- Display -->
+    <rect x="50" y="20" width="220" height="140" rx="8" fill="#09090a" stroke="#8cbbf1" stroke-width="1.5"/>
+    <rect x="56" y="26" width="208" height="128" rx="5" fill="#030303"/>
+    <!-- Keyboard Base -->
+    <path d="M 30 160 L 290 160 L 310 178 A 3 3 0 0 1 307 182 L 13 182 A 3 3 0 0 1 10 178 Z" fill="#8cbbf1" stroke="#5d8bc1" stroke-width="0.8"/>
+  </g>
+</svg>

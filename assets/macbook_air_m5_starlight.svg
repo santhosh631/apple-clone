@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="100%" height="100%">
+  <defs>
+    <linearGradient id="wall" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#d9e6f2"/>
+      <stop offset="100%" stop-color="#b9cfe7"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="400" height="300" fill="url(#wall)"/>
+
+  <!-- Table surface -->
+  <path d="M 0 220 L 400 220 L 400 300 L 0 300 Z" fill="#8c6c50"/>
+  <path d="M 0 220 L 400 220 L 400 226 L 0 226 Z" fill="#755a42"/>
+
+  <!-- Books stacked -->
+  <rect x="40" y="180" width="70" height="40" rx="3" ry="3" fill="#e74c3c"/>
+  <rect x="35" y="195" width="80" height="25" rx="3" ry="3" fill="#3498db"/>
+  <path d="M 110 180 L 110 220" stroke="#f1c40f" stroke-width="4"/>
+
+  <!-- Opened MacBook on desk -->
+  <g transform="translate(160, 110)">
+    <!-- Screen Lid -->
+    <rect x="15" y="10" width="130" height="85" rx="6" ry="6" fill="#1c1d1f"/>
+    <rect x="18" y="13" width="124" height="79" rx="4" ry="4" fill="#0a0a0c"/>
+    <path d="M 18 92 C 50 60, 100 80, 142 50 L 142 92 Z" fill="#ffffff" opacity="0.05"/>
+    <!-- Base -->
+    <path d="M 0 95 L 160 95 L 170 110 A 2 2 0 0 1 168 113 L -8 113 A 2 2 0 0 1 -10 110 Z" fill="#aba69f"/>
+    <rect x="20" y="97" width="120" height="8" rx="1" ry="1" fill="#333"/>
+  </g>
+
+  <!-- Library Bookshelf silhouette in background -->
+  <rect x="320" y="20" width="60" height="200" fill="#5c4033" opacity="0.3"/>
+  <rect x="320" y="60" width="60" height="8" fill="#3d2b22" opacity="0.3"/>
+  <rect x="320" y="120" width="60" height="8" fill="#3d2b22" opacity="0.3"/>
+</svg>
